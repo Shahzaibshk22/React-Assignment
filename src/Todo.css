@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0f3d2e, #071b14);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #fff;
+}
+
+header h1 {
+    text-align: center;
+    padding: 15px;
+    font-size: 40px;
+}
+
+header p {
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    color: #ffffffa9;
+}
+
+.container {
+    width: 100%;
+    min-width: 350px;
+    border: 2px solid rgba(0, 128, 0, 0.295);
+    box-shadow: 0 0 35px #19e56f;
+}
+
+.search {
+    width: 90%;
+    margin: 0px 16px;
+    padding: 14px 18px;
+    border-radius: 30px;
+    border: 1px solid #2c5;
+    background: transparent;
+    color: #ddd;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+.create-add {
+    width: 90%;
+    margin: 0px 16px;
+    padding: 10px 0px;
+    border: none;
+    border-radius: 30px;
+    background: #19e56f;
+    color: #003a1f;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+.create-add b {
+    font-size: 18px;
+    font-weight: 00;
+}
+
+.create-update {
+    width: 89%;
+    margin: 0px 16px;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #19e56f;
+    color: #003a1f;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+li {
+    overflow-wrap: break-word;
+    overflow-y: auto;
+    margin: 0px auto;
+    height: 100px;
+    width: 290px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 18px;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 2px solid rgb(166, 255, 0);
+    font-size: 13px;
+}
+
+li button {
+    margin-top: 5px;
+    margin-right: 10px;
+    height: 25px;
+    width: auto;
+    border-radius: 5px;
+    padding-left: 20px;
+    padding-right: 0px;
+}
+
+.edit-btn {
+    background: #16242cc6;
+    color: #7cc4ff;
+    border: 2px solid transparent;
+    background-image: url(./assets/pencil-solid-full.svg);
+    background-repeat: no-repeat;
+}
+
+.del-btn {
+    background: #3a2222;
+    color: #ff7b7b;
+    border: 2px solid transparent;
+    background-image: url(./assets/trash-can-solid-full.svg);
+    background-repeat: no-repeat;
+}
